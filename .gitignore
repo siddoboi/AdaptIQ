@@ -1,0 +1,26 @@
+# secrets
+**/.env
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# data (large / licensed, do not commit)
+pipeline/data/raw/
+pipeline/data/processed/
+pipeline/figures/*.png
+pipeline/figures/*.svg
+
+# node
+node_modules/
+dist/
+build/
+.vite/
+
+# os
+.DS_Store
+Thumbs.db

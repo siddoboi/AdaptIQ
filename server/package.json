@@ -1,0 +1,19 @@
+{
+  "name": "adaptiq-server",
+  "version": "0.1.0",
+  "description": "AdaptIQ API — adaptive quiz loop over a verified question bank",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "dev": "node --watch src/app.js",
+    "start": "node src/app.js",
+    "build-bank": "node scripts/buildBank.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "@google/generative-ai": "^0.17.1"
+  }
+}
