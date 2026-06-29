@@ -24,3 +24,7 @@ build/
 # os
 .DS_Store
 Thumbs.db
+
+# keep empty data dirs in the repo
+!pipeline/data/raw/.gitkeep
+!pipeline/data/processed/.gitkeep
